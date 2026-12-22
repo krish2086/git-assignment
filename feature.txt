@@ -1,1 +1,1 @@
-"This is my feature branch file." 
+This is my feature branch file. 
