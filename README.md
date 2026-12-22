@@ -1,4 +1,4 @@
-"# Git Assignment" 
-"This repository is created for Git Assignment." 
-"It contains basic Git operations." 
-"Learning Git and GitHub commands." 
+# Git Assignment 
+This repository is created for learning Git and GitHub. 
+This project contains basic Git operations. 
+Tools Used: Git and GitHub. 
